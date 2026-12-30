@@ -1,0 +1,21 @@
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+*.swp
+*.swo
+
+# Backup and temporary files
+*.backup
+*.bak
+*.tmp
+
+# Secrets, local configuration, logs, and signing keys
+.env
+.env.*
+*.local
+*.log
+*.jks
+*.keystore
+local.properties
