@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">NEXUS</string>
+    <string name="sync_channel_name">NEXUS Clipboard Sync</string>
+    <string name="sync_channel_description">Shows when NEXUS is monitoring clipboard changes and staying connected in the background.</string>
+    <string name="sync_notification_title">NEXUS clipboard sync active</string>
+    <string name="sync_notification_action_stop">Stop</string>
+</resources>
